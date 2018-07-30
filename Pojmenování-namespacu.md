@@ -28,6 +28,7 @@ Poměrně hezky je to popsáno v následujícím komentáři:
 
 **Homogení** - mám namespace Service a v něm RequestService, ResponseService - tedy objekty podobných vlastností - funkcionality
 
+# Název třídy s předmětnou doménou vs obecný název (doména v NS)
 
 Často jsme ještě naráželi na téma jestli bychom v namespacu Control měli mít objekt pojmenovaný jenom Control nebo třeba ProductBoxControl, narazil jsem na zajímavou poznámku, která se mi celkem líbí, neříká, že v názvu objektu má být zopakovaný celý namespace, ale že název objektu by měl i bez namespacu říct o co se jedná, lépe je to vidět v ukázce:
 ```Classes names should be independent of namespace and should reflect what the class actually is:
