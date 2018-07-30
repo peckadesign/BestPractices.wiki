@@ -1,5 +1,4 @@
 # Pojmenování namespaců v jednotném vs. množném čísle
-Volil bych spíše jednotné pojmenování, ale nebral bych to jako uplně striktní dogma a vždy se zamyslel nad konkrétní příkladem.
 
 Hodně záleží na členění kódu respketive jeho abstrakci, když budu chtít někam zapouzdřit HTTP request a response, tak objekty Request a Response dám do namespacu Http, případně v namespacu Http vytvořím namespace Request a Resposne, kdy v příslušných namespacech bude RequestService a ResponseService.
 
@@ -35,7 +34,5 @@ Poměrně hezky je to popsáno v následujícím komentáři:
 - Symfony\Component\Validator\Constraints\Email should be Symfony\Component\Validator\Constraints\EmailConstraint
 - Application\Service\Mail should be Application\Service\MailService
 ```
-
-Všechno to ale berte jako, že to je nějaké obecné doporučení, které se používá a pokud si obhajíte v konkrétním případě odlišný postup, tak bych se to nebál zkusit, třeba to bude dávat smysl a jít cestou absolutní striktnosti by bylo hloupé.
 
 Jinak čerpal jsem například z http://brady.lucidgene.com/articles/good-namespaces-and-class-names , https://softwareengineering.stackexchange.com/a/75929 a https://www.ibm.com/developerworks/library/os-php-namespaces/index.html
