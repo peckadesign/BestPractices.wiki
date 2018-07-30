@@ -36,4 +36,7 @@ Poměrně hezky je to popsáno v následujícím komentáři:
 - Application\Service\Mail should be Application\Service\MailService
 ```
 
-Jinak čerpal jsem například z http://brady.lucidgene.com/articles/good-namespaces-and-class-names , https://softwareengineering.stackexchange.com/a/75929 a https://www.ibm.com/developerworks/library/os-php-namespaces/index.html
+Zdroje:
+- http://brady.lucidgene.com/articles/good-namespaces-and-class-names
+- https://softwareengineering.stackexchange.com/a/75929
+- https://www.ibm.com/developerworks/library/os-php-namespaces/index.html
