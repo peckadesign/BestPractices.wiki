@@ -22,9 +22,9 @@ Opačný přístup by mohl být, kdybych v namespacu Http vytvořil namespace Se
     - ResponseService
 
 Poměrně hezky je to popsáno v následujícím komentáři:
-```
-If a package is named in the singular, it doesn't mean that each member of the package is an instance of the package; it contains related but heterogeneous concepts. If it is named in the plural (as they often are), I would expect that the package contains homogeneous concepts.
-```
+
+> If a package is named in the singular, it doesn't mean that each member of the package is an instance of the package; it contains related but heterogeneous concepts. If it is named in the plural (as they often are), I would expect that the package contains homogeneous concepts.
+
 **Heterogení** - v namespacu Request mám objekty typu service, facade, mapper…
 
 **Homogení** - mám namespace Service a v něm RequestService, ResponseService - tedy objekty podobných vlastností - funkcionality
